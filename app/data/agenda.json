@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c01",
+    "titulo": "Bienvenida y keynote",
+    "ponente": "Equipo organizador",
+    "track": "General",
+    "sala": "Auditorio",
+    "hora": "09:00",
+    "duracion": 30
+  },
+  {
+    "id": "c02",
+    "titulo": "Un cerebro para todo el equipo: memoria compartida para programar con IA en Google Antigravity",
+    "ponente": "Anthony Peña",
+    "track": "IA",
+    "sala": "Sala 1",
+    "hora": "09:45",
+    "duracion": 40
+  },
+  {
+    "id": "c03",
+    "titulo": "Interfaces que cargan con mala señal",
+    "ponente": "Ponente de ejemplo",
+    "track": "Web",
+    "sala": "Sala 2",
+    "hora": "09:45",
+    "duracion": 30
+  },
+  {
+    "id": "c04",
+    "titulo": "Tu primera app con Jetpack Compose",
+    "ponente": "Ponente de ejemplo",
+    "track": "Mobile",
+    "sala": "Sala 3",
+    "hora": "10:30",
+    "duracion": 40
+  },
+  {
+    "id": "c05",
+    "titulo": "Desplegar sin miedo con Cloud Run",
+    "ponente": "Ponente de ejemplo",
+    "track": "Cloud",
+    "sala": "Sala 2",
+    "hora": "10:30",
+    "duracion": 30
+  },
+  {
+    "id": "c06",
+    "titulo": "Gemini en producción: lo que no sale en la demo",
+    "ponente": "Ponente de ejemplo",
+    "track": "IA",
+    "sala": "Sala 1",
+    "hora": "11:15",
+    "duracion": 40
+  },
+  {
+    "id": "c07",
+    "titulo": "Accesibilidad que sí se nota",
+    "ponente": "Ponente de ejemplo",
+    "track": "Web",
+    "sala": "Sala 3",
+    "hora": "11:15",
+    "duracion": 30
+  },
+  {
+    "id": "c08",
+    "titulo": "Firebase para equipos pequeños",
+    "ponente": "Ponente de ejemplo",
+    "track": "Cloud",
+    "sala": "Sala 2",
+    "hora": "12:00",
+    "duracion": 30
+  }
+]

@@ -1,0 +1,113 @@
+:root {
+  --fondo: #f6f7f9;
+  --superficie: #ffffff;
+  --texto: #1f2328;
+  --texto-suave: #5b636e;
+  --borde: #e3e6ea;
+  --azul: #1a73e8;
+  --verde: #188038;
+  --rojo: #d93025;
+  --amarillo: #f9ab00;
+  --radio: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #121417;
+    --superficie: #1c1f24;
+    --texto: #e8eaed;
+    --texto-suave: #9aa0a6;
+    --borde: #2d3137;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
+}
+
+.cabecera {
+  padding: 24px 16px 8px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.subtitulo {
+  margin: 4px 0 0;
+  color: var(--texto-suave);
+}
+
+main {
+  padding: 8px 16px 32px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.charla {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 14px 16px;
+  display: grid;
+  gap: 4px;
+}
+
+.charla-hora {
+  font-weight: 600;
+  color: var(--azul);
+  font-variant-numeric: tabular-nums;
+}
+
+.charla-titulo {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.charla-ponente {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.charla-track {
+  justify-self: start;
+  margin-top: 4px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--borde);
+}
+
+.charla-track[data-track="IA"] { background: var(--azul); color: #fff; }
+.charla-track[data-track="Web"] { background: var(--verde); color: #fff; }
+.charla-track[data-track="Mobile"] { background: var(--rojo); color: #fff; }
+.charla-track[data-track="Cloud"] { background: var(--amarillo); color: #1f2328; }
+
+.estado {
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+.estado:empty {
+  display: none;
+}

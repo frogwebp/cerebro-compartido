@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "codebase-memory": {
+      "command": "RUTA/AL/BINARIO/codebase-memory-mcp",
+      "args": [],
+      "env": {
+        "CBM_CACHE_DIR": "RUTA/A/UNA/CARPETA/DE/INDICES"
+      }
+    }
+  }
+}

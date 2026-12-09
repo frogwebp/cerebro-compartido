@@ -1,0 +1,23 @@
+# Memoria personal: nunca se comparte
+personal/
+
+# Configuración local de MCP (rutas propias de cada máquina)
+.agents/mcp_config.json
+
+# Secretos
+.env
+.env.*
+*.key
+*.pem
+
+# Índices locales de grafos de código
+graphify-out/
+.codebase-index/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.obsidian/workspace*.json
+
+# Propuesta de la charla: queda solo en la copia local
+charla/propuesta.md
